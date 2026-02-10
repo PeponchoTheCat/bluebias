@@ -1,7 +1,7 @@
 # BD-2 DSP Architect Spec
 
 ## 1. Goal & References
-- Model the Boss BD-2 Blues Driver character: touch-sensitive breakup, asymmetric clipping, glassy top end.
+- Model the BD-2 Blues Driver character: touch-sensitive breakup, asymmetric clipping, glassy top end.
 - Tie every block back to formulas in docs/theory.md (sections 2, 3, 4, 5, 8).
 - Output should be suitable for offline block processing (256–2048 sample chunks) at 44.1–96 kHz.
 
