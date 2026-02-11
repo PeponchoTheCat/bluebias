@@ -50,6 +50,7 @@ Real-time constraints and plugin formats are **explicitly out of scope** for now
 - Pre/post filtering (HPF / LPF)
 - Tone shaping (tilt-style controls)
 - State-based effects (filters, delay lines)
+- Reference theory lives in `docs/` so every module maps back to its math.
 
 ---
 

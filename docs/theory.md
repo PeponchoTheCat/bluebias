@@ -20,13 +20,13 @@ The goal is to provide a **rigorous but implementation-oriented** theoretical fr
 
 ### 1.1 Sampling
 
-An analog audio signal ( x(t) ) is sampled uniformly in time with sampling period ( T_s = 1/f_s ), producing a discrete-time signal:
+An analog audio signal $( x(t) )$ is sampled uniformly in time with sampling period $( T_s = 1/f_s )$, producing a discrete-time signal:
 
 $$
 x[n] = x(nT_s), \quad n \in \mathbb{Z}
 $$
 
-where ( f_s ) is the sampling frequency (e.g. 44.1 kHz or 48 kHz).
+where $( f_s )$ is the sampling frequency (e.g. 44.1 kHz or 48 kHz).
 
 In software, a finite-length signal is represented as a vector:
 
@@ -52,8 +52,8 @@ $$
 
 where:
 
-* ( \boldsymbol{\theta} ) are static parameters (gain, tone, etc.);
-* ( \mathbf{s}_{k-1} ) is the internal state carried across blocks.
+* $( \boldsymbol{\theta} )$ are static parameters (gain, tone, etc.);
+* $( \mathbf{s}_{k-1} )$ is the internal state carried across blocks.
 
 ---
 
@@ -264,7 +264,7 @@ To mitigate aliasing:
 Mathematically:
 
 $$
-y[n] = \downarrow_K \left{ h_{LP} * f\left( \uparrow_K { x[n] } \right) \right}
+y[n] = \downarrow_K \left( h_{LP} * f\left( \uparrow_K x[n] \right) \right)
 $$
 
 ---
